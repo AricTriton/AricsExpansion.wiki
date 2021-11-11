@@ -1,1 +1,3 @@
 AricsExpansion is a collaborative mod for [Strive4Power](strive4power.itch.io/strive-for-power) by Maverik. It was initially created by [Aric Triton](https://itch.io/profile/arictriton) as an expansion to the farm system and has expanded over the years to be a major overhaul of a vast majority of the game's systems. It has turned into a collaborative effort by multiple modders within the community to create a single, easy to install mod to add extra sexiness to the existing game.
+
+You can discuss the mod with a group of active modders in the mod's [Discord](https://discord.gg/Yha2g38DEe) or via the original game's forums and Discord.
